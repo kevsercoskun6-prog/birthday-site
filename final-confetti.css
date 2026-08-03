@@ -1,0 +1,7 @@
+/* Uzun süreli final konfetileri */
+.final .confetti { z-index: 5; overflow: hidden; }
+.final .confetti i { position: absolute; width: 12px; height: 20px; opacity: 0; box-shadow: 0 3px 8px #0005; animation: longConfetti 8.5s cubic-bezier(.14,.67,.32,1) forwards; }
+@keyframes longConfetti {
+  8% { opacity: 1; }
+  100% { transform: translate(var(--x), 110vh) rotate(var(--turn)); opacity: 0; }
+}

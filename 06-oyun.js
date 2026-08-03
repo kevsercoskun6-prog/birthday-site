@@ -1,0 +1,3 @@
+/* SAYFA 6 — Quiz soruları. correct değeri ilk cevap için 0, ikinci için 1 şeklindedir. */
+window.birthdaySite = window.birthdaySite || {};
+window.birthdaySite.quiz = { kicker:'Küçük bir oyun', title:'Bakalım ne kadar iyi <em>hatırlıyorsun?</em>', questions:[{q:'Birlikte ilk kez hangi şehre gittik?',a:['İzmir','Ankara','Mersin'],correct:1},{q:'İlk fotoğrafımızı nerede çektik?',a:['Calipso','Vapur','Cafe Luce'],correct:2},{q:'En sevdiğimiz ortak tatlı hangisi?',a:['Pablo Cup','Atölye Waffle','Keroz Waffle'],correct:1},{q:'Birlikte yapmayı en sevdiğimiz aktivite nedir?',a:['Mimarlıkta sabahlamak','Kampüs/köyde yürümek','Cafe Illada dizi/film izlemek'],correct:2},{q:'Beraber bindiğimiz ilk toplu taşıma aracı neydi?',a:['Metro','Vapur','Dolmuş'],correct:1}] };

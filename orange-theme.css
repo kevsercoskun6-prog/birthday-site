@@ -1,0 +1,17 @@
+/* Warm orange / terracotta theme override. */
+:root { --bg:#fff6eb; --card:#fffdfa; --ink:#3c271d; --rose:#d66e2d; --gold:#eeaf4b; }
+body { background:var(--bg); }
+.hero-shade { background:linear-gradient(180deg,#4c210d30,#301408bc); }
+.hero h1 em, h2 em { color:#e47b35; }
+.words, .wishes, .notes, footer { background:#fffdf9; }
+.memories, .birthday-letter { background:#fff0df; }
+.word-back { background:#d66e2d; }
+.music { background:#f9dec3; }
+.record-art { background:linear-gradient(145deg,#e47b35,#8e421f); box-shadow:24px 24px 0 #f1bb60; }
+.counter-section, .final { background:#3a2218; }
+.counter-glow { background:radial-gradient(circle at 80% 20%,#e47b3557,transparent 28%),radial-gradient(circle at 15% 80%,#f0ae4b43,transparent 25%); }
+.letter-paper { background:#fffaf2; }
+.cake-bottom { background:#d66e2d; }.cake-top { background:#f1c6a5; }.plate { background:#f0ae4b; }
+.secret-box { background:#fff8ef; }.secret-box>span { color:#eeaf4b; }
+.secret-media { border-color:#e3ba91; color:#bd7b42; }
+.button:hover { box-shadow:0 12px 28px #d66e2d66; }

@@ -1,0 +1,4 @@
+/* Final celebration: intentionally vivid and generous. */
+.confetti { z-index: 4; overflow: hidden; }
+.confetti i { width: 11px; height: 18px; box-shadow: 0 2px 5px #0004; animation: fall 4s cubic-bezier(.14,.7,.3,1) forwards; }
+@keyframes fall { 20% { opacity: 1; } to { transform: translate(var(--x), 100vh) rotate(900deg); opacity: 0; } }

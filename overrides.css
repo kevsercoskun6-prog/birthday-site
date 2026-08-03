@@ -1,0 +1,17 @@
+/* Personal hero photo and warm sunset palette. */
+:root { --ink: #3d261d; --rose: #c86e2d; --gold: #e5a54b; --cream: #fff6eb; --white: #ffffff; }
+body { background: var(--cream); }
+.hero-photo { background-image: linear-gradient(125deg, rgba(76,35,16,.2), rgba(35,15,7,.46)), url('../images/hero-memory.png'); background-position: center 35%; }
+.hero-overlay { background: linear-gradient(180deg, rgba(72,29,10,.18), rgba(50,19,7,.72)); }
+.hero h1 span, .final h2 em { color: #ffc58a; }
+.story, .reasons, .notes, footer { background: #fffdf9; }
+.gallery-section { background: #fff0df; }
+.playlist { background: #f8dfc8; }
+.playlist-art { background: linear-gradient(145deg, #d97831, #8d4220); box-shadow: 25px 28px 0 #f0b75b; }
+.counter-section, .final { background: #3b2118; }
+.counter-bg { background: radial-gradient(circle at 80% 20%, #dd772856, transparent 28%), radial-gradient(circle at 15% 80%, #f2ac4a42, transparent 25%); }
+.paper { background: #fffaf2; }
+.flip-back { background: #c86e2d; }
+.secret-grid i { background: linear-gradient(135deg, #ffd0a2, #d97831); }
+.secret-grid i:nth-child(2) { background: linear-gradient(135deg, #ffe3b5, #e5a54b); }
+.secret-grid i:nth-child(3) { background: linear-gradient(135deg, #f8d9c3, #b95b2b); }

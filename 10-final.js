@@ -1,0 +1,3 @@
+/* SAYFA 10 — Final ve gizli sürpriz */
+window.birthdaySite = window.birthdaySite || {};
+window.birthdaySite.final = { kicker:'Bugün senin günün', title:'İyi ki Doğdun Sevgilim', text:'Seni tanıdığım için kendimi çok şanslı hissediyorum.<br>Umarım bu yeni yaşın sana sağlık, mutluluk ve tüm hayallerini getirir.', button:'Baştan İzle', footerLeft:'Senin için, sevgiyle hazırlandı', footerRight:'İyi ki varsın', secretKicker:'Gizli sürpriz', secretTitle:'Buraya kadar geldiğine göre sana bir <em>sürpriz daha...</em>', secretText:'Bu alanı daha sonra sevdiğin bir fotoğraf, video veya özel bir mesajla doldurabilirsin.' };
